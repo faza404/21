@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.header {
+    width: 100%;
+    height: 1000px;
+    background-color: #101220;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.header__logo {
+    width: 233px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.nav__bar {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.nav__left {
+    display: flex;
+    align-items: center;
+}
+
+.select {
+    width: 200px;
+    height: 30px;
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    padding: 0 5px;
+    font-size: 16px;
+    margin-left: 25px;
+    cursor: pointer;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.select option {
+    background-color: #232028;
+    color: white;
+    font-size: 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 5px 10px;
+    cursor: pointer;
+    border: 1px transparent;
+}
+
+.nav__right {
+    display: flex;
+    align-items: center;
+}
+
+.header__btn {
+    width: 150px;
+    height: 40px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+.main {
+    background-color: #101220;
+}
+
+.main__info {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.lil {
+    background-color: #232028 ;
+    border-radius: 35px;
+    padding: 10px;
+    margin-left: 20px;
+}
+
+.main__text {
+    color: white;
+ 
+}
+
+.main_ {
+    color: white;
+  
+}
+
+.div__right {
+    display: flex;
+
+    gap: 20px;
+}
